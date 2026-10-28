@@ -1,0 +1,5 @@
+/home/user/Documentos/Github/hyper-x-quadcast-s/README.md
+/home/user/Documentos/Github/hyper-x-quadcast-s/docs/ASSET-CREDITS.md
+/home/user/Documentos/Github/hyper-x-quadcast-s/docs/PROTOCOL.md
+/home/user/Documentos/Github/hyper-x-quadcast-s/web/index.html
+/home/user/Documentos/Github/hyper-x-quadcast-s/web/public/models/README.md
